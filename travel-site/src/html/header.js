@@ -1,4 +1,7 @@
 import logo from "../assets/icons/logo.svg";
+import whatsapp from "../assets/icons/whatsapp.svg";
+import telegram from "../assets/icons/telegram.svg";
+import viber from "../assets/icons/viber.svg";
 
 export default function header() {
 return `
@@ -37,15 +40,15 @@ return `
                     <div class="header-social">
 
                         <a href="#" class="social">
-                            <img src="/src/assets/icons/whatsapp.svg" alt="">
+                            <img src="${whatsapp}" alt="WhatsApp">
                         </a>
 
                         <a href="#" class="social">
-                            <img src="/src/assets/icons/telegram.svg" alt="">
+                            <img src="${telegram}" alt="Telegram">
                         </a>
 
                         <a href="#" class="social">
-                            <img src="/src/assets/icons/viber.svg" alt="">
+                            <img src="${viber}" alt="Viber">
                         </a>
 
                     </div>
