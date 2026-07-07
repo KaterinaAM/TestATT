@@ -1,6 +1,9 @@
 import logo from "../assets/icons/logo.svg";
+import whatsapp from "../assets/icons/whatsapp.svg";
+import telegram from "../assets/icons/telegram.svg";
+import viber from "../assets/icons/viber.svg";
 
-export default function footer(){
+export default function footer() {
 
 return `
 
@@ -13,11 +16,18 @@ return `
             <div class="footer__left">
 
                 <div class="footer__brand">
-                <img class="footer__logo" src="${logo}" alt="Ekskursii.by">
-                <h1 class="footer__brand-title">kskursii.by</h1>
-            </div>
 
-                <h3 class="footer__title">КОНТАКТЫ</h3>
+                    <img class="footer__logo" src="${logo}" alt="Ekskursii.by">
+
+                    <h1 class="footer__brand-title">
+                        kskursii.by
+                    </h1>
+
+                </div>
+
+                <h3 class="footer__title">
+                    КОНТАКТЫ
+                </h3>
 
                 <a href="tel:+375173944913" class="footer__phone">
                     ☎ +375 17 394-49-13
@@ -29,19 +39,19 @@ return `
 
                 <div class="footer__social">
 
-    <a href="#" class="social">
-        <img src="/src/assets/icons/whatsapp.svg" alt="WhatsApp">
-    </a>
+                    <a href="#" class="social">
+                        <img src="${whatsapp}" alt="WhatsApp">
+                    </a>
 
-    <a href="#" class="social">
-        <img src="/src/assets/icons/telegram.svg" alt="Telegram">
-    </a>
+                    <a href="#" class="social">
+                        <img src="${telegram}" alt="Telegram">
+                    </a>
 
-    <a href="#" class="social">
-        <img src="/src/assets/icons/viber.svg" alt="Viber">
-    </a>
+                    <a href="#" class="social">
+                        <img src="${viber}" alt="Viber">
+                    </a>
 
-</div>
+                </div>
 
             </div>
 
