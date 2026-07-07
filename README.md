@@ -9,19 +9,18 @@ Travel Site
 - JavaScript (ES6)
 - Vite
 
-Запуск проекта
+1. Клонировать репозиторий:
+git clone <ссылка на GitHub>
 
-```bash
+2. Перейти в папку проекта:
+cd travel-site
+
+3. Установить зависимости:
 npm install
+
+4. Запустить проект в режиме разработки:
 npm run dev
-```
 
-После запуска открыть:
+5. После запуска открыть проект в браузере по адресу:
+http://localhost:5173
 
-http://localhost:5173/
-
-Production
-
-```bash
-npm run build
-```
